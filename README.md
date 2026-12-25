@@ -253,8 +253,7 @@
 </p>
 
 <p align="center">
-  <img width="44%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Prachipandey28&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  <img width="54%" src="https://leetcard.jacoblin.cool/WkFud1X6jF?theme=dark&font=Outfit&ext=heatmap" alt="LeetCode Live Heatmap" />
+  <img width="52%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Prachipandey28&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
