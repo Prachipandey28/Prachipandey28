@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Prachi Pandey Terminal Profile">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c1021"/>
+      <stop offset="100%" stop-color="#141129"/>
+    </linearGradient>
+    <linearGradient id="headerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#151b35"/>
+      <stop offset="100%" stop-color="#1e1538"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f7ff"/>
+      <stop offset="50%" stop-color="#8a2be2"/>
+      <stop offset="100%" stop-color="#ff2e93"/>
+    </linearGradient>
+    <radialGradient id="coreHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#8a2be2" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#8a2be2" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="g" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .k { fill: #00f7ff; font-weight: 700; }
+      .v { fill: #e2e8f0; }
+      .d { fill: #64748b; }
+      .p { fill: #c084fc; font-weight: 700; }
+      .ok { fill: #34d399; font-weight: 700; }
+      .y { fill: #fbbf24; font-weight: 700; }
+      .pk { fill: #f472b6; font-weight: 700; }
+      .blink { animation: blink 1s steps(2, start) infinite; }
+      @keyframes blink { 0%,49%{opacity:1;} 50%,100%{opacity:0;} }
+    </style>
+  </defs>
+
+  <!-- Outer Window -->
+  <rect x="2" y="2" width="996" height="316" rx="16" fill="url(#termBg)" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.5"/>
+  <!-- Title Bar -->
+  <path d="M 2 18 A 16 16 0 0 1 18 2 L 982 2 A 16 16 0 0 1 998 18 L 998 40 L 2 40 Z" fill="url(#headerBg)"/>
+  <line x1="2" y1="40" x2="998" y2="40" stroke="#38bdf8" stroke-opacity="0.2" stroke-width="1"/>
+  <!-- Window Controls -->
+  <circle cx="24" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="21" r="6" fill="#27c93f"/>
+  <text x="500" y="25" text-anchor="middle" class="mono" font-size="12.5" fill="#94a3b8">prachi@ai-lab: ~/command-center — zsh</text>
+  <text x="974" y="25" text-anchor="end" class="mono" font-size="11" fill="#34d399">● LIVE</text>
+
+  <!-- Left Animated AI Core Orbit -->
+  <g transform="translate(155, 178)">
+    <circle cx="0" cy="0" r="108" fill="url(#coreHalo)"/>
+    <!-- Outer Rotating Ring -->
+    <g>
+      <circle cx="0" cy="0" r="88" fill="none" stroke="#00f7ff" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="10 8"/>
+      <circle cx="88" cy="0" r="4" fill="#00f7ff" filter="url(#g)"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+    </g>
+    <!-- Mid Counter-Rotating Ring -->
+    <g>
+      <ellipse cx="0" cy="0" rx="68" ry="30" fill="none" stroke="#a855f7" stroke-opacity="0.65" stroke-width="1.6"/>
+      <circle cx="-68" cy="0" r="3.5" fill="#ff2e93" filter="url(#g)"/>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="9s" repeatCount="indefinite"/>
+    </g>
+    <!-- Tilted Orbit -->
+    <g transform="rotate(60)">
+      <ellipse cx="0" cy="0" rx="68" ry="30" fill="none" stroke="#00f7ff" stroke-opacity="0.55" stroke-width="1.4"/>
+      <animateTransform attributeName="transform" type="rotate" from="60" to="420" dur="11s" repeatCount="indefinite"/>
+    </g>
+    <!-- Core Hex -->
+    <polygon points="0,-28 24,-14 24,14 0,28 -24,14 -24,-14" fill="#0f172a" stroke="url(#coreGrad)" stroke-width="2.5" filter="url(#g)"/>
+    <text x="0" y="6" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#00f7ff">AI</text>
+    <text x="0" y="114" text-anchor="middle" class="mono" font-size="11.5" fill="#94a3b8" letter-spacing="1.5">PRACHI.SYS v2.6</text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="305" y1="62" x2="305" y2="294" stroke="#38bdf8" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Right Terminal Specs -->
+  <g transform="translate(332, 74)" class="mono" font-size="13.5">
+    <text x="0" y="0"><tspan class="ok">prachi@ai-lab</tspan><tspan class="d"> ~ % </tspan><tspan class="v">./whoami --live</tspan></text>
+    <line x1="0" y1="12" x2="625" y2="12" stroke="#334155" stroke-width="1"/>
+
+    <text x="0" y="38"><tspan class="k">ROLE      </tspan><tspan class="d">│ </tspan><tspan class="v">B.Tech AI &amp; DS • Social Media Head @ Arya Intelverse</tspan></text>
+    <text x="0" y="64"><tspan class="k">CAMPUS    </tspan><tspan class="d">│ </tspan><tspan class="v">Arya College of Engineering &amp; IT, Jaipur </tspan><tspan class="ok">(CGPA 9.3 / 10.0)</tspan></text>
+    <text x="0" y="90"><tspan class="k">CORE AI   </tspan><tspan class="d">│ </tspan><tspan class="v">GenAI • RAG • Groq • Gemini • YOLOv8 • Grad-CAM • NLP</tspan></text>
+    <text x="0" y="116"><tspan class="k">STACK     </tspan><tspan class="d">│ </tspan><tspan class="v">Python • C++ • React • Next.js • Flask • Streamlit • SQL</tspan></text>
+    <text x="0" y="142"><tspan class="k">SHIPPED   </tspan><tspan class="d">│ </tspan><tspan class="pk">Dhun</tspan><tspan class="d"> • </tspan><tspan class="pk">OsteoScan</tspan><tspan class="d"> • </tspan><tspan class="pk">EduSense</tspan><tspan class="d"> • </tspan><tspan class="pk">Cynbit AI</tspan><tspan class="d"> • </tspan><tspan class="pk">Aetheria</tspan></text>
+    <text x="0" y="168"><tspan class="k">WINS      </tspan><tspan class="d">│ </tspan><tspan class="y">Hack 4 Health #1 (₹5K)</tspan><tspan class="d"> • </tspan><tspan class="p">Microsoft CodeForge '25 Finalist</tspan></text>
+    <text x="0" y="194"><tspan class="k">DSA       </tspan><tspan class="d">│ </tspan><tspan class="v">LeetCode </tspan><tspan class="y">109+ Solved (50d Badge)</tspan><tspan class="d"> • </tspan><tspan class="v">CodeChef Bronze</tspan></text>
+    <text x="0" y="220"><tspan class="k">STATUS    </tspan><tspan class="d">│ </tspan><tspan class="ok">Open to AI/ML Internships, Hackathons &amp; Collabs</tspan><tspan class="k blink"> █</tspan></text>
+  </g>
+</svg>

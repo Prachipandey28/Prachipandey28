@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="Footer Banner">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070913"/>
+      <stop offset="50%" stop-color="#14102b"/>
+      <stop offset="100%" stop-color="#070913"/>
+    </linearGradient>
+    <linearGradient id="w1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#8a2be2" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff2e93" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff2e93" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#00f7ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8a2be2" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f7ff"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#ff2e93"/>
+    </linearGradient>
+    <clipPath id="fc">
+      <rect x="0" y="0" width="1200" height="130" rx="16"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#fc)">
+    <rect width="1200" height="130" fill="url(#fbg)"/>
+    <path fill="url(#w1)" d="M0,45 Q300,10 600,45 T1200,45 L1200,130 L0,130 Z">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,45 Q300,10 600,45 T1200,45 L1200,130 L0,130 Z;
+                M0,38 Q300,72 600,38 T1200,38 L1200,130 L0,130 Z;
+                M0,45 Q300,10 600,45 T1200,45 L1200,130 L0,130 Z"/>
+    </path>
+    <path fill="url(#w2)" d="M0,62 Q300,90 600,58 T1200,62 L1200,130 L0,130 Z">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M0,62 Q300,90 600,58 T1200,62 L1200,130 L0,130 Z;
+                M0,68 Q300,35 600,70 T1200,68 L1200,130 L0,130 Z;
+                M0,62 Q300,90 600,58 T1200,62 L1200,130 L0,130 Z"/>
+    </path>
+    <text x="600" y="76" text-anchor="middle" class="mono" font-size="22" font-weight="800" fill="url(#txt)" letter-spacing="4">CODE • LEARN • BUILD • REPEAT</text>
+    <text x="600" y="102" text-anchor="middle" class="mono" font-size="11.5" fill="#cbd5e1" letter-spacing="2">CRAFTED WITH PASSION &amp; LATE-NIGHT AI EXPERIMENTS // PRACHI PANDEY</text>
+  </g>
+</svg>
