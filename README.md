@@ -25,15 +25,7 @@
 </p>
 
 <p align="center">
-  <code>
-    <a href="#-identity-terminal">Terminal</a> &nbsp;•&nbsp;
-    <a href="#-hall-of-fame">Trophies</a> &nbsp;•&nbsp;
-    <a href="#-flagship-deployments">Projects</a> &nbsp;•&nbsp;
-    <a href="#-telemetry--tech-universe">Stack</a> &nbsp;•&nbsp;
-    <a href="#-experience">Experience</a> &nbsp;•&nbsp;
-    <a href="#-analytics-command-deck">Analytics</a> &nbsp;•&nbsp;
-    <a href="#-connect">Connect</a>
-  </code>
+  <a href="#-identity-terminal"><b>Terminal</b></a> &nbsp;•&nbsp; <a href="#-hall-of-fame"><b>Trophies</b></a> &nbsp;•&nbsp; <a href="#-flagship-deployments"><b>Projects</b></a> &nbsp;•&nbsp; <a href="#-telemetry--tech-universe"><b>Stack</b></a> &nbsp;•&nbsp; <a href="#-experience"><b>Experience</b></a> &nbsp;•&nbsp; <a href="#-analytics-command-deck"><b>Analytics</b></a> &nbsp;•&nbsp; <a href="#-connect"><b>Connect</b></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
